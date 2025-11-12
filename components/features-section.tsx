@@ -38,7 +38,7 @@ export default function FeaturesSection() {
         {/* Section Header */}
         <div className="text-center mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-            Why Choose Skillaker?
+            Why Choose Scholar Skils?
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             We are committed to providing exceptional educational services that 
